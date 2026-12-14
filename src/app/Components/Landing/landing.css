@@ -1,0 +1,113 @@
+/* SYONAIRE landing page. Scoped under .lp. It is its own full-screen scroll area,
+   so it works whatever height/overflow rules the rest of the app sets on html/body. */
+.lp {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  background: #0a0a0c;
+  color: #f5f3ee;
+  font-family: "Manrope", system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.lp *, .lp *::before, .lp *::after { box-sizing: border-box; }
+.lp a { text-decoration: none; }
+
+.lp-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 24px 40px; border-bottom: 1px solid #26262c;
+}
+.lp-brand { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 3px; color: #f2b705; }
+.lp-nav { display: flex; flex-wrap: nowrap; gap: clamp(12px, 3vw, 32px); font-size: clamp(13px, 1.6vw, 15px); white-space: nowrap; }
+.lp-nav a { color: #c9ccd1; }
+.lp-nav a:hover { color: #fff; }
+
+.lp-hero {
+  display: flex; justify-content: center; padding: 72px 40px;
+  background:
+    radial-gradient(520px 360px at 82% 18%, rgba(242,183,5,.32), rgba(242,183,5,0) 70%),
+    radial-gradient(460px 340px at 12% 92%, rgba(245,243,238,.16), rgba(245,243,238,0) 70%),
+    #0a0a0c;
+}
+.lp-glass {
+  width: 100%; max-width: 1040px; display: flex; flex-direction: column; gap: 32px;
+  padding: clamp(28px, 5vw, 64px); border-radius: 32px;
+  background: linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,.04));
+  backdrop-filter: blur(28px) saturate(170%); -webkit-backdrop-filter: blur(28px) saturate(170%);
+  border: 1px solid rgba(255,255,255,.22);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(255,255,255,.06), 0 24px 60px rgba(0,0,0,.5);
+}
+.lp-h1 { margin: 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: clamp(44px, 9vw, 104px); line-height: .98; letter-spacing: -3px; text-wrap: balance; }
+.lp-accent { color: #f2b705; }
+.lp-kicker { margin-top: -16px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #c9ccd1; }
+.lp-lead { margin: 0; max-width: 640px; font-size: 22px; line-height: 1.5; color: #f5f3ee; }
+.lp-cta { display: flex; flex-wrap: wrap; gap: 16px; }
+
+.lp-btn {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border-radius: 999px;
+  font-size: 16px; backdrop-filter: blur(16px) saturate(170%); -webkit-backdrop-filter: blur(16px) saturate(170%);
+  transition: transform .2s ease, filter .2s ease;
+}
+.lp-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.lp-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.lp-btn--gold {
+  background: linear-gradient(180deg, rgba(242,183,5,.55), rgba(242,183,5,.22));
+  border: 1px solid rgba(242,183,5,.75);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 8px 24px rgba(242,183,5,.18);
+  color: #fff; font-weight: 700;
+}
+.lp-btn--glass {
+  background: linear-gradient(180deg, rgba(255,255,255,.2), rgba(255,255,255,.06));
+  border: 1px solid rgba(255,255,255,.3);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 8px 24px rgba(0,0,0,.3);
+  color: #f5f3ee; font-weight: 500;
+}
+
+.lp-wrap { width: 100%; max-width: 1040px; }
+.lp-col12 { display: flex; flex-direction: column; gap: 12px; }
+.lp-col32 { display: flex; flex-direction: column; gap: 32px; }
+.lp-col40 { display: flex; flex-direction: column; gap: 40px; }
+
+.lp-sport { display: flex; justify-content: center; padding: 88px 40px; background: #0a0a0c; }
+.lp-eyebrow { font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: #9aa0a6; }
+.lp-h2 { margin: 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -1px; }
+.lp-copy { margin: 0; max-width: 680px; font-size: 18px; line-height: 1.6; color: #c9ccd1; }
+.lp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+.lp-card { border: 1px solid #3a3a42; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px; }
+.lp-card-title { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 22px; }
+.lp-card-text { font-size: 16px; line-height: 1.6; color: #9aa0a6; }
+
+.lp-creed { display: flex; justify-content: center; padding: 56px 40px; background: #151519; }
+.lp-creed-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px 40px; }
+.lp-creed-word { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: clamp(48px, 11vw, 112px); line-height: 1; letter-spacing: -2px; color: #f2b705; }
+.lp-creed-line { margin: 0; font-size: clamp(18px, 3vw, 28px); line-height: 1.3; color: #f5f3ee; }
+
+.lp-principles { display: flex; justify-content: center; padding: 72px 40px; }
+.lp-principle { display: flex; flex-wrap: wrap; gap: 12px 40px; border-top: 3px solid #f2b705; padding-top: 24px; }
+.lp-principle-title { flex: 0 0 240px; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 28px; }
+.lp-principle-text { flex: 1 1 360px; min-width: 0; max-width: 640px; font-size: 18px; line-height: 1.6; color: #c9ccd1; }
+
+.lp-foot { display: flex; justify-content: center; padding: 40px; border-top: 1px solid #26262c; }
+.lp-foot-in { display: flex; flex-direction: column; gap: 12px; font-size: 13px; line-height: 1.6; color: #7a7e85; }
+
+@media (max-width: 600px) {
+  .lp-bar { padding: 18px 20px; }
+  .lp-hero { padding: 36px 16px; }
+  .lp-sport { padding: 56px 20px; }
+  .lp-creed { padding: 40px 20px; }
+  .lp-principles { padding: 48px 20px; }
+  .lp-foot { padding: 28px 20px; }
+  .lp-h2 { font-size: 30px; }
+  .lp-lead { font-size: 19px; }
+  .lp-btn { width: 100%; justify-content: center; text-align: center; }
+  .lp-principle-title { flex-basis: 100%; font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lp { scroll-behavior: auto; }
+  .lp-btn { transition: none; }
+}

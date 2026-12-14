@@ -1,21 +1,10 @@
-"use client";
-import { useEffect } from "react";
-import Onboarding from "./Components/Onboarding/Onboarding";
-import Banner from "./Components/IntroBanner/Banner";
-import SpotlightOverlay from "./Components/Game_Assistant/SpotlightOverlay";
+import Landing from "./Components/Landing/Landing";
+
+export const metadata = {
+  title: "SYONAIRE | Become the last person standing",
+  description: "SYONit! Tournamusement: a simple Yes or No mind sport. Think differently, play to become a SYONAIRE and redeem prizes.",
+};
+
 export default function Home() {
-  useEffect(() => {
-    function setDynamicHeight() {
-      const vh = window.innerHeight * 0.01;
-      document.documentElement.style.setProperty('--vh', `${vh}px`);
-    }
-    
-    window.addEventListener('resize', setDynamicHeight);
-    setDynamicHeight();
-  }, []);
-  return (
-   <div className="">
-    <Banner />
-   </div>
-  );
+  return <Landing />;
 }

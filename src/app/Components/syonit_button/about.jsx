@@ -46,7 +46,7 @@ const router = useRouter();
            if (audioBuffer) {
               playSound(audioBuffer, '/Sounds/click_sound.wav');
             }
-        router.push("/")}}
+        router.push("/welcome")}}
     >
         No
     </button>
