@@ -39,7 +39,6 @@ export default function HowToPlay() {
       "Players with the highest cumulative points advance to the next round.",
       "The majority batch is frozen and eliminated at the end of the round.",
 "If the minority advancing is an even number, the Break-the-Tie Joker™ alarm gives one frozen majority player a chance to return.",
-"Play continues through individual, duo, and trio Tournamusements™.",
 "The last remaining player is crowned the SYONAIRE™"
         ]
     },
@@ -48,8 +47,7 @@ export default function HowToPlay() {
         details: [
           "Builds critical thinking under pressure",
           "Encourages creative decision-making",
-          "Trains quick judgment and reduces procrastination",
-          "Engages individuals, duos, and trios in dynamic rounds",
+          "Trains quick judgment and discourages procrastination",
           "Minimum of 3 players required to start a game"
         ]
     },
@@ -59,11 +57,7 @@ export default function HowToPlay() {
     "No-questions-asked Yes/No gameplay",
     "Three opportunities per round: Chance™, Choice™ & Strategy™",
       "Players advance by being in the minority batch",
-      "Individual, Duo, and Trio Tournamusements™",
       "Break-the-Tie Joker™ for frozen majority comeback",
-      "Sound-proof transparent glass box with frosted timer panels",
-      "Visual revelation of team discussions (live show feature)",
-      "Feedback discussion after each Tournamusement™",
       "Minority batch scores 10 pts per opportunity",
       "Players can also accumulate points toward prizes",
       "Banking system retains 29% when saving points",
